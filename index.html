@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="./asset/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Spotify - Web Player: Music for everyone</title>
+</head>
+<body>
+    <div class="main">
+        <div class="sidebar">
+            <div class="navbar">
+                <div class="nav-option" style="opacity: 1;">
+                    <i class="fa-solid fa-house"></i>
+                    <a href="#">Home</a>
+                </div>
+                <div class="nav-option">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <a href="#">Search</a>
+                </div>
+            </div>
+            <div class="library">
+                <div class="options">
+                    <div class="lib-option nav-option">
+                        <img src="./asset/library_icon.png" alt="">
+                        <a href="#">Your Library</a>
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-plus"></i>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="lib-boxes">
+                    <div class="box">
+                        <p class="box-p1">Create your first playlist</p>
+                        <p class="box-p2">It's easy, we'll help you</p>
+                        <button class="badge">Create playlist</button>
+                    </div>
+                    <div class="box">
+                        <p class="box-p1">Let's find some podcast to follow</p>
+                        <p class="box-p2">we'll keep you updated on new episodes</p>
+                        <button class="badge">Browse podcasts</button>
+                    </div>
+                   
+                </div>
+            </div>
+        </div>
+        <div class="main-content">
+            <div class="sticky-nav">
+                <div class="sticky-nav-icons">
+                    <img src="./asset/backward_icon.png" alt="" class="btn">
+                    <img src="./asset/forward_icon.png" alt="" class="hide btn">
+                </div>
+                <div class="sticky-nav-options">
+                    <button class="badge nav-item hide">Explore Premium</button>
+                    <button class="badge nav-item dark-badge">
+                        <i class="fa-regular fa-circle-down"></i>
+                        Install App
+                    </button>
+                    <i class="fa-chisel fa-regular fa-user nav-item user-icon"></i>
+                </div>
+            </div>
+
+            
+            <h2>Recently Played</h2>
+            <div class="card-container">
+                <div class="card">
+                    <img src="./asset/card1img.jpeg" class="card-img">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daily updates of the most playeds...</p>
+                </div>
+            </div>
+
+            <h2>Trending Now near you</h2>
+            <div class="card-container">
+                <div class="card">
+                    <img src="./asset/card2img.jpeg" class="card-img">
+                    <p class="card-title">Sanam Teri Kasam</p>
+                    <p class="card-info">Himesh Reshmmiya, Sameer Anjaan, Subrat...</p>
+                </div>
+                <div class="card">
+                    <img src="./asset/card3img.jpeg" class="card-img">
+                    <p class="card-title">Tu Meri Main Tera Main Tera Tu - ...</p>
+                    <p class="card-info">Your daily updates of the most playeds...</p>
+                </div>
+                <div class="card">
+                    <img src="./asset/card4img.jpeg" class="card-img">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daily updates of the most playeds...</p>
+                </div>
+                <div class="card">
+                    <img src="./asset/card7img.jpeg" class="card-img">
+                    <p class="card-title">Barota</p>
+                    <p class="card-info">Sidhu Moose Wala <br> the Kidd</p>
+                </div>
+                <div class="card">
+                    <img src="./asset/card8img.jpeg" class="card-img">
+                    <p class="card-title">Sahiba</p>
+                    <p class="card-info">Aditya Rikhari</p>
+                </div>
+                <div class="card">
+                    <img src="./asset/card9img.jpeg" class="card-img">
+                    <p class="card-title">4 Aadmi</p>
+                    <p class="card-info">Sumit Parta, Mr.Maxxx</p>
+                </div>
+                <div class="card">
+                    <img src="./asset/card10img.jpeg" class="card-img">
+                    <p class="card-title">Good Goodbye</p>
+                    <p class="card-info">HWASA</p>
+                </div>
+                <div class="card">
+                    <img src="./asset/card11img.jpeg" class="card-img">
+                    <p class="card-title">Aashiqui 2</p>
+                    <p class="card-info">Mithoon, Ankit Tiwari Jeet Gannguli</p>
+                </div>
+            </div>
+
+            <h2>Popular artists</h2>
+            <div class="card-container">
+                <div class="card">
+                    <img src="./asset/artist-1.jpeg" class="card-img" style="border-radius: 50%; height: 150px;">
+                    <p class="card-title">Pritam</p>
+                    <p class="card-info">Aritst</p>
+                </div>
+                <div class="card">
+                    <img src="./asset/artist-2.jpeg" class="card-img" style="border-radius: 50%;">
+                    <p class="card-title">A.R.Rahman</p>
+                    <p class="card-info">Aritst</p>
+                </div>
+                <div class="card">
+                    <img src="./asset/artist-3.jpeg" class="card-img" style="border-radius: 50%;">
+                    <p class="card-title">Arijit Singh</p>
+                    <p class="card-info">Aritst</p>
+                </div>
+                <div class="card">
+                    <img src="./asset/artist-4.jpeg" class="card-img" style="border-radius: 50%;">
+                    <p class="card-title">Sachin-Jigar</p>
+                    <p class="card-info">Aritst</p>
+                </div>
+                <div class="card">
+                    <img src="./asset/artist-5.jpeg" class="card-img" style="border-radius: 50%;">
+                    <p class="card-title">Vishal-Shekar</p>
+                    <p class="card-info">Aritst</p>
+                </div>
+                <div class="card">
+                    <img src="./asset/artist-6.jpeg" class="card-img" style="border-radius: 50%;">
+                    <p class="card-title">Atif Aslam</p>
+                    <p class="card-info">Aritst</p>
+                </div>
+                <div class="card">
+                    <img src="./asset/artist-7.jpeg" class="card-img" style="border-radius: 50%;">
+                    <p class="card-title">Yo Yo Honey Singh</p>
+                    <p class="card-info">Aritst</p>
+                </div>
+
+            </div>
+
+
+            
+            <h2>Featured charts</h2>
+            <div class="card-container">
+                <div class="card">
+                    <img src="./asset/card5img.jpeg" class="card-img">
+                    <p class="card-info">Your Weekly update of the most played...</p>
+                </div>
+                <div class="card">
+                    <img src="./asset/card6img.jpeg" class="card-img">
+                    <p class="card-info">Your daily updates of the most playeds...</p>
+                </div>
+                <div class="card">
+                    <img src="./asset/card1img.jpeg" class="card-img">
+                    <p class="card-info">Your daily updates of the most playeds...</p>
+                </div>
+            </div>
+
+            <div class="footer">
+                <div class="line"></div>
+            </div>
+
+        </div>
+        <div class="music-player">
+            <div class="album">
+                <div class="album-img">
+                    <img src="asset/album-img.jpeg" alt="">
+                </div>
+                <div class="album-desc">
+                    <p class="album-title">Daylight</p>
+                    <p class="album-singer">David Kushner</p>
+                </div>
+                <i class="fa-solid fa-circle-plus album-add-icon"></i>
+            </div>
+            <div class="player">
+                <div class="player-controls">
+                    <img src="./asset/player_icon1.png" class="player-control-icon">
+                    <img src="./asset/player_icon2.png" class="player-control-icon">
+                    <img src="./asset/player_icon3.png" class="player-control-icon" style="opacity: 1; height: 2rem;">
+                    <img src="./asset/player_icon4.png" class="player-control-icon">
+                    <img src="./asset/player_icon5.png" class="player-control-icon">
+                </div>
+                <div class="playback-bar">
+                    <span class="curr-time">00:00</span>
+                    <input type="range" class="progress-bar music-range" step="1" min="0" max="100" value="0">
+                    <span class="tot-time">03:33</span>
+                </div>
+            </div>
+            <div class="controls">
+                <img src="./asset/control_icon1.png" alt="" class="control-icon">
+                <img src="./asset/control_icon2.png" alt="" class="control-icon">
+                <img src="./asset/control_icon3.png" alt="" class="control-icon">
+                <img src="./asset/control_icon4.png" alt="" class="control-icon">
+                <img src="./asset/control_icon5.png" alt="" class="control-icon"> 
+                <input type="range" class="volume-control music-range" step="1" min="0" max="100" value="50">
+
+            </div>
+        </div>
+    </div>
+</body>
+</html>
